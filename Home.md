@@ -26,14 +26,7 @@ ID=arno  # ID for brain image
 	recon-all -all -i $IMAGE -s $ID -sd $FREESURFER_OUT
 
 `$DHOST=/Users/binarybottle
- $DOCK=/home/jovyan/work
- $IMAGE=$DOCK
- $ID=arno
-
- docker run --rm -ti -v ${DHOST}:${DOCK} --entrypoint /bin/bash nipy/mindboggle
-
- FREESURFER_OUT=$DOCK/freesurfer_subjects
- recon-all -all -i $IMAGE -s $ID -sd $FREESURFER_OUT`
+ `
 
 
 
