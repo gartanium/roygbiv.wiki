@@ -17,6 +17,7 @@ $ID=arno  (Notice that arno correlates with arno in the example data…)
 
 4.	Run the image: Run the following command. Notice the {} around $DHOST and $DOCK. 
 docker run --rm -ti -v ${DHOST}:${DOCK} --entrypoint /bin/bash nipy/mindboggle
+*NOTE* Make sure you specifically start Docker or you will get an error saying that daemon can't find your file specified.
 
 5.	Inside of the docker container run the following commands, first to reset the variables (we are now in a Linux environment), then to set the output data destination, and then finally to start the data processing. It took my home PC several hours to process the data, and generate the surface files.
 DOCK=/home/jovyan/work  # path to HOST from Docker container
