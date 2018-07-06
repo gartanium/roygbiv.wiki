@@ -25,7 +25,7 @@ ID=arno  # ID for brain image
 	FREESURFER_OUT=$DOCK/freesurfer_subjects
 	recon-all -all -i $IMAGE -s $ID -sd $FREESURFER_OUT
 
-`$DHOST=/Users/binarybottle
+`foo`$DHOST=/Users/binarybottle
  $DOCK=/home/jovyan/work
  $IMAGE=$DOCK
  $ID=arno
@@ -34,6 +34,8 @@ ID=arno  # ID for brain image
 
  FREESURFER_OUT=$DOCK/freesurfer_subjects
  recon-all -all -i $IMAGE -s $ID -sd $FREESURFER_OUT`
+
+
 
 6.	Now we will use get_data.py to generate VTK files. This file can be found in your roygbiv folder. For it to generate VTK files, you will have to run it in a python environment that has support for VTK. I recommend using conda (Anaconda) and following this guide: https://github.com/conda-forge/vtk-feedstock
 7.	Use conda to run get_data.py found at roygbiv/roygbiv/get_data.py
