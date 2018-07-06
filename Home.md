@@ -25,7 +25,7 @@ ID=arno  # ID for brain image
 	FREESURFER_OUT=$DOCK/freesurfer_subjects
 	recon-all -all -i $IMAGE -s $ID -sd $FREESURFER_OUT
 
-`foo`$DHOST=/Users/binarybottle
+`$DHOST=/Users/binarybottle
  $DOCK=/home/jovyan/work
  $IMAGE=$DOCK
  $ID=arno
